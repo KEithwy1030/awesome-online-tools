@@ -1009,6 +1009,14 @@
     "url": "https://attendancecalculator.org"
   },
   {
+    "name": "US Soccer Coaching License Pathway",
+    "url": "https://soccer-coaching-license-two.vercel.app/",
+    "description": "Free guide to US soccer coaching licenses from Grassroots to Pro, with requirements, course lengths, real fees and a pathway finder tool.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -1816,7 +1824,7 @@
     "name": "Chipss Audio Tools",
     "pricing": "Free",
     "url": "https://music.chipss.cc/"
-    },
+  },
   {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
