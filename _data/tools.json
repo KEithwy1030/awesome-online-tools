@@ -1611,6 +1611,14 @@
     "featured": false
   },
   {
+    "name": "HYROX Training Plan Generator",
+    "url": "https://hyrox-training-plan-sepia.vercel.app/",
+    "description": "Free HYROX training plan generator building four, eight or twelve week plans by level and training days, with a finish time estimator.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -1816,7 +1824,7 @@
     "name": "Chipss Audio Tools",
     "pricing": "Free",
     "url": "https://music.chipss.cc/"
-    },
+  },
   {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
