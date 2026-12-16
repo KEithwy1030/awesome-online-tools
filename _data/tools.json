@@ -403,6 +403,14 @@
     "featured": false
   },
   {
+    "name": "TikTok Shop Fee Calculator",
+    "url": "https://tiktok-shop-fee-calculator.pages.dev/",
+    "description": "Free TikTok Shop fee calculator for US sellers covering referral fees, affiliate commission, payout and profit per sale without any signup required.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1816,7 +1824,7 @@
     "name": "Chipss Audio Tools",
     "pricing": "Free",
     "url": "https://music.chipss.cc/"
-    },
+  },
   {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
