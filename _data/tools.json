@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free Etsy fee calculator showing listing, transaction, payment processing and Offsite Ads fees plus profit, margin and break-even price per sale.",
+    "featured": false,
+    "name": "Etsy Fee Calculator",
+    "pricing": "Free",
+    "url": "https://etsy-fee-calculator-six.vercel.app/"
   }
 ]
